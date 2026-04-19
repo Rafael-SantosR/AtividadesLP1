@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<TabPane fx:id="tabPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="400.0" style="-fx-background-color: #333;" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.PrimaryController">
+   <tabs>
+      <Tab text="Menu">
+         <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="275.0" prefWidth="400.0" style="-fx-background-color: #e8f1f9;">
+               <children>
+                  <Label layoutX="80.0" layoutY="30.0" prefHeight="79.0" prefWidth="241.0" style="-fx-font-weight: bold;" text="Gerenciamento Barbearia" textAlignment="CENTER">
+                     <font><Font size="20.0" /></font>
+                  </Label>
+                  <Button layoutX="123.0" layoutY="115.0" onAction="#irParaCliente" prefHeight="35.0" prefWidth="154.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-border-radius: 15; -fx-background-radius: 15;" text="Clientes" />
+                  <Button layoutX="123.0" layoutY="170.0" onAction="#irParaBarbeiro" prefHeight="35.0" prefWidth="154.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-border-radius: 15; -fx-background-radius: 15;" text="Barbeiros" />
+                  <Button layoutX="123.0" layoutY="225.0" onAction="#irParaMaquina" prefHeight="35.0" prefWidth="154.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-border-radius: 15; -fx-background-radius: 15;" text="Máquinas" />
+               </children>
+            </AnchorPane>
+         </content>
+      </Tab>
+
+      <Tab text="Cliente">
+         <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="275.0" prefWidth="400.0" style="-fx-background-color: #e8f1f9;">
+               <children>
+                  <Label layoutX="110.0" layoutY="20.0" text="Registro de Cliente">
+                     <font><Font name="System Bold" size="22.0" /></font>
+                  </Label>
+                  <Label layoutX="40.0" layoutY="75.0" text="Nome"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldNomeCliente" layoutX="140.0" layoutY="73.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Label layoutX="40.0" layoutY="115.0" text="CPF"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldCpfCliente" layoutX="140.0" layoutY="113.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Label layoutX="40.0" layoutY="155.0" text="Telefone"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldTelefoneCliente" layoutX="140.0" layoutY="153.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Button layoutX="150.0" layoutY="202.0" onAction="#registrarCliente" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 10; -fx-border-radius: 10;" text="Registrar" />
+
+                  <Button layoutX="40.0" layoutY="255.0" onAction="#acaoCorte" prefWidth="80.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Corte" />
+                  <Button layoutX="160.0" layoutY="255.0" onAction="#acaoBarba" prefWidth="80.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Barba" />
+                  <Button layoutX="280.0" layoutY="255.0" onAction="#acaoPagamento" prefWidth="80.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Pagar" />
+
+                  <TextArea fx:id="txtCliente" layoutX="40.0" layoutY="300.0" prefHeight="55.0" prefWidth="320.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+               </children>
+            </AnchorPane>
+         </content>
+      </Tab>
+
+      <Tab text="Barbeiro">
+         <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="275.0" prefWidth="400.0" style="-fx-background-color: #e8f1f9;">
+               <children>
+                  <Label layoutX="100.0" layoutY="20.0" text="Registro de Barbeiro">
+                     <font><Font name="System Bold" size="22.0" /></font>
+                  </Label>
+                  <Label layoutX="40.0" layoutY="75.0" text="Nome"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldNomeBarbeiro" layoutX="140.0" layoutY="73.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Label layoutX="40.0" layoutY="115.0" text="Espec."><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldEspecialidade" layoutX="140.0" layoutY="113.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Label layoutX="40.0" layoutY="155.0" text="Turno"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldTurno" layoutX="140.0" layoutY="153.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Button layoutX="150.0" layoutY="200.0" onAction="#registrarBarbeiro" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 10; -fx-border-radius: 10;" text="Registrar" />
+
+                  <Button layoutX="40.0" layoutY="255.0" onAction="#acaoDisponivel" prefWidth="90.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Disponível" />
+                  <Button layoutX="155.0" layoutY="255.0" onAction="#acaoOcupado" prefWidth="90.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Ocupado" />
+                  <Button layoutX="270.0" layoutY="255.0" onAction="#acaoAlmoco" prefWidth="90.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Almoço" />
+
+                  <TextArea fx:id="txtBarbeiro" layoutX="40.0" layoutY="300.0" prefHeight="55.0" prefWidth="320.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+               </children>
+            </AnchorPane>
+         </content>
+      </Tab>
+
+      <Tab text="Máquina">
+         <content>
+            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="275.0" prefWidth="400.0" style="-fx-background-color: #e8f1f9;">
+               <children>
+                  <Label layoutX="100.0" layoutY="20.0" text="Registro de Máquina">
+                     <font><Font name="System Bold" size="22.0" /></font>
+                  </Label>
+                  <Label layoutX="40.0" layoutY="75.0" text="Modelo"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldModeloMaquina" layoutX="140.0" layoutY="73.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Label layoutX="40.0" layoutY="115.0" text="Marca"><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldMarcaMaquina" layoutX="140.0" layoutY="113.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Label layoutX="40.0" layoutY="155.0" text="Manut."><font><Font size="16.0" /></font></Label>
+                  <TextField fx:id="fieldUltimaManutencao" layoutX="140.0" layoutY="153.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+
+                  <Button layoutX="150.0" layoutY="198.0" onAction="#registrarMaquina" prefHeight="30.0" prefWidth="100.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 10; -fx-border-radius: 10;" text="Registrar" />
+
+                  <Button layoutX="40.0" layoutY="255.0" onAction="#acaoLigar" prefWidth="80.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Ligar" />
+                  <Button layoutX="160.0" layoutY="255.0" onAction="#acaoLimpar" prefWidth="80.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Limpar" />
+                  <Button layoutX="280.0" layoutY="255.0" onAction="#acaoManutencao" prefWidth="80.0" style="-fx-background-color: #d9d7ef; -fx-border-color: #1f252f; -fx-background-radius: 8; -fx-border-radius: 8;" text="Reparo" />
+
+                  <TextArea fx:id="txtMaquina" layoutX="40.0" layoutY="300.0" prefHeight="55.0" prefWidth="320.0" style="-fx-border-color: #888; -fx-border-radius: 5;" />
+               </children>
+            </AnchorPane>
+         </content>
+      </Tab>
+   </tabs>
+</TabPane>
